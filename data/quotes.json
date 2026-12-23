@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "text": "The unexamined life is not worth living.",
+    "author": "Socrates",
+    "categories": ["Philosophy", "Wisdom"]
+  },
+  {
+    "id": 2,
+    "text": "The only true wisdom is in knowing you know nothing.",
+    "author": "Socrates",
+    "categories": ["Philosophy", "Wisdom"]
+  },
+  {
+    "id": 3,
+    "text": "Knowing yourself is the beginning of all wisdom.",
+    "author": "Aristotle",
+    "categories": ["Philosophy", "Wisdom"]
+  },
+  {
+    "id": 4,
+    "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "author": "Will Durant",
+    "categories": ["Philosophy", "Motivation"]
+  },
+  {
+    "id": 5,
+    "text": "Happiness depends upon ourselves.",
+    "author": "Aristotle",
+    "categories": ["Philosophy", "Life"]
+  },
+  {
+    "id": 6,
+    "text": "You have power over your mind — not outside events. Realize this, and you will find strength.",
+    "author": "Marcus Aurelius",
+    "categories": ["Philosophy", "Motivation"]
+  },
+  {
+    "id": 7,
+    "text": "Waste no more time arguing about what a good man should be. Be one.",
+    "author": "Marcus Aurelius",
+    "categories": ["Philosophy", "Leadership"]
+  },
+  {
+    "id": 8,
+    "text": "The happiness of your life depends upon the quality of your thoughts.",
+    "author": "Marcus Aurelius",
+    "categories": ["Philosophy", "Life"]
+  },
+  {
+    "id": 9,
+    "text": "We suffer more often in imagination than in reality.",
+    "author": "Seneca",
+    "categories": ["Philosophy", "Wisdom"]
+  },
+  {
+    "id": 10,
+    "text": "Luck is what happens when preparation meets opportunity.",
+    "author": "Seneca",
+    "categories": ["Motivation", "Wisdom"]
+  },
+  {
+    "id": 11,
+    "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+    "author": "Seneca",
+    "categories": ["Philosophy", "Life"]
+  },
+  {
+    "id": 12,
+    "text": "A journey of a thousand miles begins with a single step.",
+    "author": "Lao Tzu",
+    "categories": ["Wisdom", "Motivation"]
+  },
+  {
+    "id": 13,
+    "text": "Nature does not hurry, yet everything is accomplished.",
+    "author": "Lao Tzu",
+    "categories": ["Wisdom", "Life"]
+  },
+  {
+    "id": 14,
+    "text": "Mastering others is strength. Mastering yourself is true power.",
+    "author": "Lao Tzu",
+    "categories": ["Wisdom", "Leadership"]
+  },
+  {
+    "id": 15,
+    "text": "It does not matter how slowly you go as long as you do not stop.",
+    "author": "Confucius",
+    "categories": ["Motivation", "Wisdom"]
+  },
+  {
+    "id": 16,
+    "text": "Life is really simple, but we insist on making it complicated.",
+    "author": "Confucius",
+    "categories": ["Life", "Wisdom"]
+  },
+  {
+    "id": 17,
+    "text": "Imagination is more important than knowledge. For knowledge is limited, whereas imagination embraces the entire world.",
+    "author": "Albert Einstein",
+    "categories": ["Science", "Wisdom"]
+  },
+  {
+    "id": 18,
+    "text": "Life is like riding a bicycle. To keep your balance, you must keep moving.",
+    "author": "Albert Einstein",
+    "categories": ["Life", "Motivation"]
+  },
+  {
+    "id": 19,
+    "text": "In the middle of difficulty lies opportunity.",
+    "author": "Albert Einstein",
+    "categories": ["Motivation", "Wisdom"]
+  },
+  {
+    "id": 20,
+    "text": "The important thing is not to stop questioning. Curiosity has its own reason for existence.",
+    "author": "Albert Einstein",
+    "categories": ["Science", "Philosophy"]
+  },
+  {
+    "id": 21,
+    "text": "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less.",
+    "author": "Marie Curie",
+    "categories": ["Science", "Wisdom"]
+  },
+  {
+    "id": 22,
+    "text": "Be less curious about people and more curious about ideas.",
+    "author": "Marie Curie",
+    "categories": ["Science", "Life"]
+  },
+  {
+    "id": 23,
+    "text": "If I have seen further it is by standing on the shoulders of Giants.",
+    "author": "Isaac Newton",
+    "categories": ["Science", "Wisdom"]
+  },
+  {
+    "id": 24,
+    "text": "Somewhere, something incredible is waiting to be known.",
+    "author": "Carl Sagan",
+    "categories": ["Science", "Motivation"]
+  },
+  {
+    "id": 25,
+    "text": "We are a way for the cosmos to know itself.",
+    "author": "Carl Sagan",
+    "categories": ["Science", "Philosophy"]
+  },
+  {
+    "id": 26,
+    "text": "The first principle is that you must not fool yourself — and you are the easiest person to fool.",
+    "author": "Richard Feynman",
+    "categories": ["Science", "Wisdom"]
+  },
+  {
+    "id": 27,
+    "text": "I would rather have questions that can't be answered than answers that can't be questioned.",
+    "author": "Richard Feynman",
+    "categories": ["Science", "Philosophy"]
+  },
+  {
+    "id": 28,
+    "text": "That brain of mine is something more than merely mortal; as time will show.",
+    "author": "Ada Lovelace",
+    "categories": ["Science", "Motivation"]
+  },
+  {
+    "id": 29,
+    "text": "The Analytical Engine weaves algebraic patterns just as the Jacquard loom weaves flowers and leaves.",
+    "author": "Ada Lovelace",
+    "categories": ["Science", "Literature"]
+  },
+  {
+    "id": 30,
+    "text": "The most dangerous phrase in the language is, 'We've always done it this way.'",
+    "author": "Grace Hopper",
+    "categories": ["Leadership", "Science"]
+  },
+  {
+    "id": 31,
+    "text": "A ship in port is safe, but that's not what ships are built for.",
+    "author": "Grace Hopper",
+    "categories": ["Motivation", "Leadership"]
+  },
+  {
+    "id": 32,
+    "text": "We can only see a short distance ahead, but we can see plenty there that needs to be done.",
+    "author": "Alan Turing",
+    "categories": ["Science", "Motivation"]
+  },
+  {
+    "id": 33,
+    "text": "Sometimes it is the people no one imagines anything of who do the things that no one can imagine.",
+    "author": "Alan Turing",
+    "categories": ["Motivation", "Life"]
+  },
+  {
+    "id": 34,
+    "text": "Simplicity is the ultimate sophistication.",
+    "author": "Leonardo da Vinci",
+    "categories": ["Wisdom", "Philosophy"]
+  },
+  {
+    "id": 35,
+    "text": "Learning never exhausts the mind.",
+    "author": "Leonardo da Vinci",
+    "categories": ["Science", "Wisdom"]
+  },
+  {
+    "id": 36,
+    "text": "Look up at the stars and not down at your feet. Try to make sense of what you see, and wonder about what makes the universe exist.",
+    "author": "Stephen Hawking",
+    "categories": ["Science", "Motivation"]
+  },
+  {
+    "id": 37,
+    "text": "Intelligence is the ability to adapt to change.",
+    "author": "Stephen Hawking",
+    "categories": ["Science", "Life"]
+  },
+  {
+    "id": 38,
+    "text": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "categories": ["Motivation", "Life"]
+  },
+  {
+    "id": 39,
+    "text": "Whenever you find yourself on the side of the majority, it is time to pause and reflect.",
+    "author": "Mark Twain",
+    "categories": ["Wisdom", "Leadership"]
+  },
+  {
+    "id": 40,
+    "text": "Never put off till tomorrow what may be done day after tomorrow just as well.",
+    "author": "Mark Twain",
+    "categories": ["Humor", "Literature"]
+  },
+  {
+    "id": 41,
+    "text": "If you tell the truth, you don't have to remember anything.",
+    "author": "Mark Twain",
+    "categories": ["Humor", "Wisdom"]
+  },
+  {
+    "id": 42,
+    "text": "Be yourself; everyone else is already taken.",
+    "author": "Oscar Wilde",
+    "categories": ["Humor", "Life"]
+  },
+  {
+    "id": 43,
+    "text": "We are all in the gutter, but some of us are looking at the stars.",
+    "author": "Oscar Wilde",
+    "categories": ["Literature", "Motivation"]
+  },
+  {
+    "id": 44,
+    "text": "I can resist everything except temptation.",
+    "author": "Oscar Wilde",
+    "categories": ["Humor", "Literature"]
+  },
+  {
+    "id": 45,
+    "text": "Experience is simply the name we give our mistakes.",
+    "author": "Oscar Wilde",
+    "categories": ["Humor", "Wisdom"]
+  },
+  {
+    "id": 46,
+    "text": "To be, or not to be, that is the question.",
+    "author": "William Shakespeare",
+    "categories": ["Literature", "Philosophy"]
+  },
+  {
+    "id": 47,
+    "text": "All the world's a stage, and all the men and women merely players.",
+    "author": "William Shakespeare",
+    "categories": ["Literature", "Life"]
+  },
+  {
+    "id": 48,
+    "text": "Brevity is the soul of wit.",
+    "author": "William Shakespeare",
+    "categories": ["Literature", "Humor"]
+  },
+  {
+    "id": 49,
+    "text": "There is no charm equal to tenderness of heart.",
+    "author": "Jane Austen",
+    "categories": ["Literature", "Life"]
+  },
+  {
+    "id": 50,
+    "text": "I declare after all there is no enjoyment like reading! How much sooner one tires of any thing than of a book!",
+    "author": "Jane Austen",
+    "categories": ["Literature", "Life"]
+  },
+  {
+    "id": 51,
+    "text": "I've learned that people will forget what you said, people will forget what you did, but people will never forget how you made them feel.",
+    "author": "Maya Angelou",
+    "categories": ["Wisdom", "Leadership"]
+  },
+  {
+    "id": 52,
+    "text": "If you don't like something, change it. If you can't change it, change your attitude.",
+    "author": "Maya Angelou",
+    "categories": ["Motivation", "Life"]
+  },
+  {
+    "id": 53,
+    "text": "Do the best you can until you know better. Then when you know better, do better.",
+    "author": "Maya Angelou",
+    "categories": ["Wisdom", "Motivation"]
+  },
+  {
+    "id": 54,
+    "text": "If there's a book that you want to read, but it hasn't been written yet, then you must write it.",
+    "author": "Toni Morrison",
+    "categories": ["Literature", "Motivation"]
+  },
+  {
+    "id": 55,
+    "text": "If you want to fly, you have to give up the things that weigh you down.",
+    "author": "Toni Morrison",
+    "categories": ["Life", "Motivation"]
+  },
+  {
+    "id": 56,
+    "text": "Lock up your libraries if you like; but there is no gate, no lock, no bolt that you can set upon the freedom of my mind.",
+    "author": "Virginia Woolf",
+    "categories": ["Literature", "Philosophy"]
+  },
+  {
+    "id": 57,
+    "text": "One cannot think well, love well, sleep well, if one has not dined well.",
+    "author": "Virginia Woolf",
+    "categories": ["Literature", "Humor"]
+  },
+  {
+    "id": 58,
+    "text": "In a time of deceit telling the truth is a revolutionary act.",
+    "author": "George Orwell",
+    "categories": ["Literature", "Leadership"]
+  },
+  {
+    "id": 59,
+    "text": "To survive it is often necessary to fight and to fight you have to dirty yourself.",
+    "author": "George Orwell",
+    "categories": ["Literature", "Philosophy"]
+  },
+  {
+    "id": 60,
+    "text": "Not all those who wander are lost.",
+    "author": "J.R.R. Tolkien",
+    "categories": ["Literature", "Life"]
+  },
+  {
+    "id": 61,
+    "text": "All we have to decide is what to do with the time that is given us.",
+    "author": "J.R.R. Tolkien",
+    "categories": ["Literature", "Wisdom"]
+  },
+  {
+    "id": 62,
+    "text": "I love deadlines. I love the whooshing noise they make as they go by.",
+    "author": "Douglas Adams",
+    "categories": ["Humor", "Literature"]
+  },
+  {
+    "id": 63,
+    "text": "Time is an illusion. Lunchtime doubly so.",
+    "author": "Douglas Adams",
+    "categories": ["Humor", "Literature"]
+  },
+  {
+    "id": 64,
+    "text": "The cure for boredom is curiosity. There is no cure for curiosity.",
+    "author": "Dorothy Parker",
+    "categories": ["Humor", "Wisdom"]
+  },
+  {
+    "id": 65,
+    "text": "Outside of a dog, a book is man's best friend. Inside of a dog it's too dark to read.",
+    "author": "Groucho Marx",
+    "categories": ["Humor", "Life"]
+  },
+  {
+    "id": 66,
+    "text": "I refuse to join any club that would have me as a member.",
+    "author": "Groucho Marx",
+    "categories": ["Humor", "Philosophy"]
+  },
+  {
+    "id": 67,
+    "text": "To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.",
+    "author": "Ralph Waldo Emerson",
+    "categories": ["Philosophy", "Life"]
+  },
+  {
+    "id": 68,
+    "text": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+    "author": "Ralph Waldo Emerson",
+    "categories": ["Leadership", "Motivation"]
+  },
+  {
+    "id": 69,
+    "text": "Go confidently in the direction of your dreams! Live the life you've imagined.",
+    "author": "Henry David Thoreau",
+    "categories": ["Motivation", "Life"]
+  },
+  {
+    "id": 70,
+    "text": "The price of anything is the amount of life you exchange for it.",
+    "author": "Henry David Thoreau",
+    "categories": ["Philosophy", "Wisdom"]
+  },
+  {
+    "id": 71,
+    "text": "He who has a why to live for can bear almost any how.",
+    "author": "Friedrich Nietzsche",
+    "categories": ["Philosophy", "Motivation"]
+  },
+  {
+    "id": 72,
+    "text": "Without music, life would be a mistake.",
+    "author": "Friedrich Nietzsche",
+    "categories": ["Philosophy", "Life"]
+  },
+  {
+    "id": 73,
+    "text": "Between stimulus and response there is a space. In that space is our power to choose our response.",
+    "author": "Viktor Frankl",
+    "categories": ["Philosophy", "Wisdom"]
+  },
+  {
+    "id": 74,
+    "text": "When we are no longer able to change a situation, we are challenged to change ourselves.",
+    "author": "Viktor Frankl",
+    "categories": ["Life", "Motivation"]
+  },
+  {
+    "id": 75,
+    "text": "Life can only be understood backwards; but it must be lived forwards.",
+    "author": "Søren Kierkegaard",
+    "categories": ["Philosophy", "Life"]
+  },
+  {
+    "id": 76,
+    "text": "I think, therefore I am.",
+    "author": "René Descartes",
+    "categories": ["Philosophy", "Science"]
+  },
+  {
+    "id": 77,
+    "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
+    "author": "Albert Camus",
+    "categories": ["Literature", "Motivation"]
+  },
+  {
+    "id": 78,
+    "text": "One is not born, but rather becomes, a woman.",
+    "author": "Simone de Beauvoir",
+    "categories": ["Philosophy", "Literature"]
+  },
+  {
+    "id": 79,
+    "text": "In the end, it's not the years in your life that count. It's the life in your years.",
+    "author": "Abraham Lincoln",
+    "categories": ["Life", "Wisdom"]
+  },
+  {
+    "id": 80,
+    "text": "Nearly all men can stand adversity, but if you want to test a man's character, give him power.",
+    "author": "Abraham Lincoln",
+    "categories": ["Leadership", "Wisdom"]
+  },
+  {
+    "id": 81,
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill",
+    "categories": ["Leadership", "Motivation"]
+  },
+  {
+    "id": 82,
+    "text": "A pessimist sees the difficulty in every opportunity; an optimist sees the opportunity in every difficulty.",
+    "author": "Winston Churchill",
+    "categories": ["Leadership", "Motivation"]
+  },
+  {
+    "id": 83,
+    "text": "No one can make you feel inferior without your consent.",
+    "author": "Eleanor Roosevelt",
+    "categories": ["Wisdom", "Motivation"]
+  },
+  {
+    "id": 84,
+    "text": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt",
+    "categories": ["Motivation", "Life"]
+  },
+  {
+    "id": 85,
+    "text": "Do one thing every day that scares you.",
+    "author": "Eleanor Roosevelt",
+    "categories": ["Motivation", "Leadership"]
+  },
+  {
+    "id": 86,
+    "text": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela",
+    "categories": ["Motivation", "Leadership"]
+  },
+  {
+    "id": 87,
+    "text": "Education is the most powerful weapon which you can use to change the world.",
+    "author": "Nelson Mandela",
+    "categories": ["Leadership", "Wisdom"]
+  },
+  {
+    "id": 88,
+    "text": "Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.",
+    "author": "Martin Luther King Jr.",
+    "categories": ["Leadership", "Wisdom"]
+  },
+  {
+    "id": 89,
+    "text": "The time is always right to do what is right.",
+    "author": "Martin Luther King Jr.",
+    "categories": ["Leadership", "Philosophy"]
+  },
+  {
+    "id": 90,
+    "text": "Injustice anywhere is a threat to justice everywhere.",
+    "author": "Martin Luther King Jr.",
+    "categories": ["Leadership", "Philosophy"]
+  },
+  {
+    "id": 91,
+    "text": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+    "author": "Mahatma Gandhi",
+    "categories": ["Life", "Wisdom"]
+  },
+  {
+    "id": 92,
+    "text": "In a gentle way, you can shake the world.",
+    "author": "Mahatma Gandhi",
+    "categories": ["Leadership", "Motivation"]
+  },
+  {
+    "id": 93,
+    "text": "An investment in knowledge pays the best interest.",
+    "author": "Benjamin Franklin",
+    "categories": ["Wisdom", "Life"]
+  },
+  {
+    "id": 94,
+    "text": "Tell me and I forget. Teach me and I remember. Involve me and I learn.",
+    "author": "Benjamin Franklin",
+    "categories": ["Wisdom", "Leadership"]
+  },
+  {
+    "id": 95,
+    "text": "Well done is better than well said.",
+    "author": "Benjamin Franklin",
+    "categories": ["Leadership", "Humor"]
+  },
+  {
+    "id": 96,
+    "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+    "author": "Thomas Edison",
+    "categories": ["Science", "Motivation"]
+  },
+  {
+    "id": 97,
+    "text": "I have not failed. I've just found 10,000 ways that won't work.",
+    "author": "Thomas Edison",
+    "categories": ["Science", "Humor"]
+  },
+  {
+    "id": 98,
+    "text": "Life is either a daring adventure or nothing at all.",
+    "author": "Helen Keller",
+    "categories": ["Life", "Motivation"]
+  },
+  {
+    "id": 99,
+    "text": "Alone we can do so little; together we can do so much.",
+    "author": "Helen Keller",
+    "categories": ["Leadership", "Life"]
+  },
+  {
+    "id": 100,
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "categories": ["Motivation", "Leadership"]
+  }
+]

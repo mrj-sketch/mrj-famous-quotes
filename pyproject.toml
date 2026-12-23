@@ -1,0 +1,17 @@
+[project]
+name = "quotes-app"
+version = "0.1.0"
+description = "Flask and vanilla JS web app for exploring 100 well-known quotes"
+requires-python = ">=3.13"
+dependencies = [
+    "flask>=3.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
