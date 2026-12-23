@@ -4,12 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>100 Timeless Quotes</title>
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("theme");
+        const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = saved || (prefersDark ? "dark" : "light");
+      } catch {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
   <script src="{{ url_for('static', filename='app.js') }}" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="container">
+      <div class="header-toolbar">
+        <label class="theme-toggle" for="theme-switch">
+          <span class="theme-toggle-label" id="theme-label">Dark Mode</span>
+          <input
+            type="checkbox"
+            id="theme-switch"
+            role="switch"
+            aria-label="Toggle dark and light mode"
+          >
+          <span class="theme-slider" aria-hidden="true"></span>
+        </label>
+      </div>
       <p class="eyebrow">Curated Anthology</p>
       <h1>100 Timeless Quotes</h1>
       <p class="subtitle">Discover random inspiration or search across authors and categories.</p>
@@ -34,7 +57,7 @@
 
       <div class="spotlight-actions">
         <button type="button" class="btn btn-primary" id="random-btn">New Random Quote</button>
-        <button type="button" class="btn btn-secondary" id="copy-btn">Copy Quote</button>
+        <button type="button" class="btn btn-secondary" id="copy-btn">Copy to Clipboard</button>
       </div>
     </section>
 
@@ -54,6 +77,7 @@
 
         <div class="filter-actions">
           <button type="button" class="btn btn-ghost" id="browse-all-btn">Browse All 100</button>
+          <button type="button" class="btn btn-secondary" id="export-csv-btn">Export to CSV</button>
           <button type="button" class="btn btn-ghost btn-clear" id="clear-filters-btn" hidden>Clear Filters</button>
         </div>
       </div>

@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import csv
+import io
 import json
 from pathlib import Path
 import pytest
@@ -37,7 +39,10 @@ def test_index_page_renders(client):
     assert res.status_code == 200
     html = res.get_data(as_text=True)
     assert "100 Timeless Quotes" in html
+    assert 'id="theme-switch"' in html
     assert 'id="author-input"' in html
+    assert 'id="export-csv-btn"' in html
+    assert "Copy to Clipboard" in html
     assert 'id="category-pills"' in html
     assert "/static/app.js" in html
 
@@ -132,3 +137,26 @@ def test_random_quote_endpoint_and_exclude_id(client):
     missing = client.get("/api/quotes/random?author=nobody_at_all")
     assert missing.status_code == 404
     assert "error" in missing.get_json()
+
+
+def test_export_quotes_csv(client):
+    # Full dataset export
+    res_all = client.get("/api/quotes/export")
+    assert res_all.status_code == 200
+    assert res_all.mimetype == "text/csv"
+    assert 'filename="quotes.csv"' in res_all.headers["Content-Disposition"]
+
+    rows_all = list(csv.DictReader(io.StringIO(res_all.get_data(as_text=True))))
+    assert len(rows_all) == 100
+    assert list(rows_all[0].keys()) == ["id", "text", "author", "categories"]
+
+    # Filtered dataset export
+    res_filtered = client.get("/api/quotes/export?author=twain&category=humor")
+    assert res_filtered.status_code == 200
+    assert 'filename="quotes-filtered.csv"' in res_filtered.headers["Content-Disposition"]
+
+    rows_filtered = list(csv.DictReader(io.StringIO(res_filtered.get_data(as_text=True))))
+    assert len(rows_filtered) == 2
+    assert all(row["author"] == "Mark Twain" for row in rows_filtered)
+    assert all("Humor" in row["categories"] for row in rows_filtered)
+

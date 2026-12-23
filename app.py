@@ -1,12 +1,14 @@
 from __future__ import annotations
 
 from collections import Counter
+import csv
+import io
 import json
 import os
 from pathlib import Path
 import random
 import unicodedata
-from flask import Flask, jsonify, render_template, request
+from flask import Flask, Response, jsonify, render_template, request
 
 DEFAULT_DATA_PATH = Path(__file__).resolve().parent / "data" / "quotes.json"
 
@@ -81,6 +83,38 @@ def create_app(data_path: Path = DEFAULT_DATA_PATH) -> Flask:
         category = request.args.get("category", "")
         matches = filter_quotes(author=author, category=category)
         return jsonify({"count": len(matches), "quotes": matches})
+
+    @app.get("/api/quotes/export")
+    def export_quotes():
+        author = request.args.get("author", "")
+        category = request.args.get("category", "")
+        matches = filter_quotes(author=author, category=category)
+
+        output = io.StringIO()
+        writer = csv.writer(output)
+        writer.writerow(["id", "text", "author", "categories"])
+        for quote in matches:
+            writer.writerow(
+                [
+                    quote["id"],
+                    quote["text"],
+                    quote["author"],
+                    "; ".join(quote["categories"]),
+                ]
+            )
+
+        filename = (
+            "quotes-filtered.csv"
+            if (author.strip() or category.strip())
+            else "quotes.csv"
+        )
+        return Response(
+            output.getvalue(),
+            mimetype="text/csv; charset=utf-8",
+            headers={
+                "Content-Disposition": f'attachment; filename="{filename}"'
+            },
+        )
 
     @app.get("/api/quotes/random")
     def random_quote():

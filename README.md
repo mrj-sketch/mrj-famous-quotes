@@ -9,7 +9,9 @@ A lightweight web application built with **Python Flask**, **plain HTML5 & CSS3*
 - **Filter by Category**: Interactive category pills with counts across 8 categories:
   - `Humor`, `Leadership`, `Life`, `Literature`, `Motivation`, `Philosophy`, `Science`, `Wisdom`
 - **Combined Filtering & Scoped Randomizer**: Browse all matching quotes in a responsive grid while drawing random quotes scoped to your active author/category filters.
-- **One-Click Actions**: Click any author name or category badge on a card to pivot filters, or copy the featured quote to your clipboard.
+- **Copy to Clipboard**: Dedicated **Copy to Clipboard** button on both the featured quote and every quote card in the list.
+- **Export to CSV**: Download all 100 quotes (`quotes.csv`) or your active filtered results (`quotes-filtered.csv`) with one click.
+- **Dark / Light Mode Switch**: Header toggle switch that swaps the color scheme by overriding `:root` CSS custom properties and remembers your preference in `localStorage`.
 
 ## Tech Stack
 
@@ -75,6 +77,7 @@ A lightweight web application built with **Python Flask**, **plain HTML5 & CSS3*
 | `GET` | `/` | — | Renders the web UI |
 | `GET` | `/api/meta` | — | Returns total quote count, sorted unique `authors`, and `categories` with counts |
 | `GET` | `/api/quotes` | `author`, `category` | Returns `{"count": int, "quotes": [...]}` matching optional filters |
+| `GET` | `/api/quotes/export` | `author`, `category` | Downloads matching quotes as a CSV attachment (`quotes.csv` or `quotes-filtered.csv`) |
 | `GET` | `/api/quotes/random` | `author`, `category`, `exclude_id` | Returns a single random quote matching optional filters (`404` if none match) |
 
 ## Running Tests
